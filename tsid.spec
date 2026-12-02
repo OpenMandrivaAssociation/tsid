@@ -1,10 +1,10 @@
 Summary:	The Time SID Manager
 Name:	tsid
 Version:	1.0
-Release:	1
+Release:	2
 Group:	Sound
 License:	GPLv2+
-Url:		http://tsid.sourceforge.net
+Url:		https://tsid.sourceforge.net/
 Source0:	http://prdownloads.sourceforge.net/tsid/%{name}-%{version}.tar.gz
 Patch0:	tsid-1.0-gcc4.patch
 BuildRequires:	autoconf
